@@ -44,6 +44,8 @@ To earn rewards, your node must stay online 24/7 so Cover Traffic and other node
 
 Follow the [Dappnode installation guide](./node-dappnode.md).
 
+---
+
 ### VPS or your own computer
 
 You can run one or several nodes on a Virtual Private Server (VPS) or on your own Linux or macOS computer. Either way, you need basic Unix command-line knowledge. To compare running a node on your own hardware with a VPS, read [this FAQ answer](./frequently-asked-questions.md#from-a-costefficiency-perspective-which-option-should-i-choose-running-a-node-on-physical-hardware-or-using-a-vps).
