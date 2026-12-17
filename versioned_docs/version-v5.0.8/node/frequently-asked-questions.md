@@ -413,7 +413,7 @@ No. Rewards come only from relaying traffic, so you need a running node with fun
 </summary>
 Both work. What matters most is that your node can handle Cover Traffic bursts: a node that can't keep up drops packets and loses the tickets for them.
 
-The minimum for a relay node is **4 CPU cores, 4 GB of RAM and 5 GB of disk**, with an uplink that handles **10 Mbit/s in both directions**. Give your node some headroom above this.
+The minimum for a relay node is **4 CPU cores, 4 GB of RAM and 5 GB of disk**, with an uplink that handles **100 Mbit/s in both directions**. Give your node some headroom above this.
 
 #### Physical hardware
 

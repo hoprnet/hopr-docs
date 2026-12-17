@@ -131,7 +131,7 @@ The burst settings below are the first values used on Piz Palu. They may change 
 
     A burst lasts about 10 seconds at 30 Mbit/s, and bursts from different Cover Traffic nodes can arrive at the same time. A node that can't keep up drops packets and loses the tickets for them, and other nodes may close their channels to it.
 
-    The minimum for a relay node is **4 CPU cores, 4 GB of RAM and 5 GB of disk**, with an uplink that handles **10 Mbit/s in both directions**. Give your node some headroom above this, especially on a VPS.
+    The minimum for a relay node is **4 CPU cores, 4 GB of RAM and 5 GB of disk**, with an uplink that handles **100 Mbit/s in both directions**. Give your node some headroom above this, especially on a VPS.
 
 :::tip Cover Traffic is only part of your earnings
 A node that is eligible for Cover Traffic also relays real traffic, for example from Gnosis VPN, and earns tickets for it in the same way.
